@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:alu"]={"alu":[132360,208384,254622,293990,302253,218072],"alungsing":[326554,307],"alungme":[394291],"alunisa":[414490,9965,3,23,649758],"aluronisa":[424364],"alutu":[859826],"alung":[947668],"alukumar":[1252174],"aluki":[1307329],"aluma":[1356609,3,6,8],"alukon":[1818296],"alunonesa":[1830107]};

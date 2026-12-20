@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lng"]={"lngki":[476275],"lng":[948445,344825],"lngkar":[1621787]};

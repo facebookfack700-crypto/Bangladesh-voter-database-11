@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fap"]={"faporuk":[901658]};

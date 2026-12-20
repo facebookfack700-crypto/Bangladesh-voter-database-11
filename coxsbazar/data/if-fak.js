@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fak"]={"fakor":[257035],"faker":[1389642,474,82,51],"fakjona":[1563136],"fakir":[1588025],"fakunja":[1823913,4324]};

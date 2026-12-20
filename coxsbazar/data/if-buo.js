@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buo"]={"buoye":[1101441,62]};

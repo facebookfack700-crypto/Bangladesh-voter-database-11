@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aje"]={"ajemula":[95025,4],"ajer":[157786],"ajen":[158816],"ajeng":[158857],"ajem":[221178,6,56577],"ajela":[789610,1004892],"ajemulah":[955775],"ajed":[1083193],"ajehar":[1666449]};

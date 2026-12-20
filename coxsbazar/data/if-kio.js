@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kio"]={"kiomon":[1607162],"kiolasa":[1660226,31],"kiosa":[1812696,16276]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ark"]={"arkim":[1113117,234],"arke":[1684019]};

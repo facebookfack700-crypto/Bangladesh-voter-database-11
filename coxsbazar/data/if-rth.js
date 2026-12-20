@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rth"]={"rthanda":[1402172,343716]};

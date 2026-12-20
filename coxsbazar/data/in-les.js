@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:les"]={"lesomi":[314687,606680],"lesanul":[393372],"lesu":[1433764,67328,321308],"lesun":[1501398],"lesur":[1627258],"lesumonahar":[1692422]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iot"]={"iothuya":[1329692]};

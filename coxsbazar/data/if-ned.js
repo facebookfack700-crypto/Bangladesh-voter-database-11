@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ned"]={"nedhat":[127427],"nedu":[314504],"nedar":[349950]};

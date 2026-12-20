@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:red"]={"redu":[121139,400364,54248,334625],"redoyal":[164100],"reduyanul":[276657],"redoyanul":[354552],"reduoyan":[399996],"reduyan":[940465],"redase":[1100888],"redoyanur":[1153004,113]};

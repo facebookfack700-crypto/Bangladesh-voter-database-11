@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fus"]={"fusung":[184510],"fusuruk":[340132],"fusunja":[777315],"fusonja":[777591],"fusing":[914274,186626,743109],"fusingu":[1100817],"fusa":[1698349],"fusapu":[1828356]};

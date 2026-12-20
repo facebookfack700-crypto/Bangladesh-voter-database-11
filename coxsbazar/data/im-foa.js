@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:foa"]={"foajiya":[1656661]};

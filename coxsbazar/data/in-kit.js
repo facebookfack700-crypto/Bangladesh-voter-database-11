@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kit"]={"kiton":[132412,960458],"kitis":[552465,686744],"kitar":[920629],"kitab":[987896],"kitori":[1843070]};

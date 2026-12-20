@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iud"]={"iudul":[691429,772996]};

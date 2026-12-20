@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ult"]={"ultfot":[1103317]};

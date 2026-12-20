@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ele"]={"eledad":[9755,241259],"elehadat":[407811,657101],"elehadud":[436113],"elehadot":[519884],"elehadad":[528125],"elem":[700625],"elehadar":[1057986]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:opi"]={"opiya":[628552,134,614711]};

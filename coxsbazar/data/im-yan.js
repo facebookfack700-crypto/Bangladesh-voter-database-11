@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yan"]={"yangkjome":[159116],"yanosing":[159255],"yanung":[159306,4],"yangthuising":[159493],"yanu":[632191,315692],"yangme":[914567],"yan":[947169,650,130,464,79,35,14,149424,2671,1784,35080,2,32,43,176513],"yanau":[947507],"yanosapru":[947509],"yanoholau":[947543],"yanosau":[947662,155],"yanusing":[1098048]};

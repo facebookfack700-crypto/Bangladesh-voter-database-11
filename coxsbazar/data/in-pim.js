@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pim"]={"pimu":[107011,997232],"pima":[169357,520546,117750,663660],"pimant":[1318269],"pimpol":[1635086]};

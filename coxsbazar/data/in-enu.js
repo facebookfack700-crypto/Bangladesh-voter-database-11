@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:enu"]={"enukoy":[159006],"enuyara":[530560],"enu":[706716,240351,6,146918,44228,559982],"enung":[947504],"enuyaj":[985030],"enuha":[1009896],"enusing":[1293096],"enupru":[1356609],"enukj":[1804599]};

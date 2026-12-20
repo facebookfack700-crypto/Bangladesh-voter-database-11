@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lag"]={"lagu":[709793,1030539],"lagj":[767174,778377]};

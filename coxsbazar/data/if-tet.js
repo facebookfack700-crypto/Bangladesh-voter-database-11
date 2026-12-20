@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tet"]={"tethangse":[947767,76],"tetendr":[1035011]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ira"]={"irak":[67579],"irad":[125878],"ira":[1054819],"irakob":[1079819],"iraf":[1107702],"iram":[1236976]};

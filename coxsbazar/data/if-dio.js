@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dio"]={"dioya":[113691],"dioyan":[702480,890392]};

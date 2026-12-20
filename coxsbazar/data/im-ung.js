@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ung"]={"ung":[368044,724567,45271,674570],"ungau":[947772],"ungkan":[1135866],"ungmapusakoma":[1563108],"ungmeyasing":[1812454,354,8],"ungmeyasingy":[1812824],"ungmeya":[1813314],"ungmasen":[1844152]};

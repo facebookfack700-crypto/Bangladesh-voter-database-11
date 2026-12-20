@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:efe"]={"efem":[548610],"efejaulah":[1032197],"efejul":[1270394],"efej":[1506473]};

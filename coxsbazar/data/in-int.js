@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:int"]={"intafa":[296001],"intesar":[413264],"intekarul":[861304],"intekab":[1089767],"intu":[1280419],"intekaf":[1281551],"intananur":[1384780]};

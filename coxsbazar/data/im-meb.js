@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:meb"]={"mebareka":[99822,79267],"meba":[191869],"mebaju":[251817],"mebaj":[1073164,46243],"mebas":[1183814,45164],"mebalika":[1474867],"mebarek":[1703185],"mebung":[1844168,34]};

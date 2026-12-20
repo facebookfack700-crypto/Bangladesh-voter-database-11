@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pum"]={"pumng":[1563527,10,31,63,664],"pumera":[1828700],"pumeraong":[1828741]};

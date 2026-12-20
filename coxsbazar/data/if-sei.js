@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sei"]={"sei":[394371,5,64,697333,176995,429569],"seidhuri":[587024,165309,179804,163646,144914],"seir":[646489,538950,6],"sein":[914472,2],"seita":[921653],"seising":[947415],"seido":[947855],"seinosa":[948214],"seiholari":[948278],"seilu":[1133412],"seino":[1698382],"seipusingtonsongja":[1828314]};

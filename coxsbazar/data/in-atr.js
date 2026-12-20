@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:atr"]={"atriking":[159021],"atrika":[779384],"atri":[947109,78777,297903]};

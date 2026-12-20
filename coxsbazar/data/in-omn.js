@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:omn"]={"omngla":[1544675],"omngsing":[1544691,19747],"omngkj":[1545023,270190],"omng":[1547570,569,14955,498,581,95931],"omngtang":[1548151],"omngsa":[1563553],"omngs":[1564622],"omngthan":[1828191],"omngja":[1828851]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nje"]={"njemng":[914591],"njefu":[1698169],"njesing":[1698279]};

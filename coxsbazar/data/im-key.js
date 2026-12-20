@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:key"]={"keyasing":[159375,1404469,203,8],"keyaji":[349979],"keyamot":[371272],"keya":[950413,572023,41420,19836,120],"keyasingme":[1564358,667],"keyang":[1587284],"keyefa":[1620911],"keyasi":[1828563],"keyangmari":[1828864]};

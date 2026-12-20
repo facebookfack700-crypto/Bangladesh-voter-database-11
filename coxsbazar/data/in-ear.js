@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ear"]={"earem":[47283,575162,529598],"ear":[366603,429197]};

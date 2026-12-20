@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hau"]={"hauladar":[1083253,84733,456362],"hau":[1698459]};

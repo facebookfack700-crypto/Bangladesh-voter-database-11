@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hik"]={"hikomot":[123308,1137647],"hikoma":[216220,146519],"hikobul":[311875],"hikom":[977925,275846],"hikam":[1503261]};

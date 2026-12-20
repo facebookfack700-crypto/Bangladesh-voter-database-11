@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aus"]={"ausatheng":[700199],"ausjala":[700232],"aus":[706205,208585,21,535],"ausing":[913949],"ausin":[914116],"ausup":[1087723]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lon"]={"lonur":[760954,48477,38784,46906,6608,168382],"londur":[1158162],"loni":[1689450,2]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:adh"]={"adhung":[159317,788107,734,381488],"adhuri":[346546],"adhori":[570099],"adhng":[700263],"adh":[764256],"adhuken":[914308],"adhun":[914407,33707],"adhoka":[946923],"adhungkan":[947466],"adhungkin":[948116],"adhuime":[948528],"adhesbori":[1034883],"adhjarsbori":[1141869],"adhim":[1210163],"adhume":[1293162,4],"adhor":[1451497]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dug"]={"duga":[201907],"dugasoyon":[314437],"dugarsoron":[1021128],"dugjong":[1828526],"dugju":[1828609]};

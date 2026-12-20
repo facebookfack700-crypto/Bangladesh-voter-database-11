@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:auk"]={"aukin":[948045]};

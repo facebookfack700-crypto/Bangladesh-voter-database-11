@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lau"]={"lau":[80632,928707,93131,135050,55656],"lausing":[701293,1113967],"laujud":[1295733],"lausi":[1506345,114971],"laukeng":[1546818],"laumng":[1547637,16496,264840],"lauyangsing":[1547753],"laukj":[1547861],"lauyangking":[1547872],"laukosing":[1547906],"laume":[1828373,491]};

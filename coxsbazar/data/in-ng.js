@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ng"]={"ng":[478991,468319,948,152738,590019]};

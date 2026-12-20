@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ugr"]={"ugrosen":[314410,1441]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sme"]={"smeraj":[453542,40657]};

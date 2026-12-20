@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ote"]={"otesing":[1548420],"otesa":[1548422]};

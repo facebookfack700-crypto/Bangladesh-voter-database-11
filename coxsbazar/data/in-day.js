@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:day"]={"dayes":[113810,696],"dayem":[293438],"dayona":[327062,1435612],"dayin":[378833],"dayomul":[411515],"dayan":[416466,681468,48281,697722],"dayomon":[553152,458068],"dayomond":[770432],"dayela":[812372],"dayif":[828318],"dayora":[1206628],"dayok":[1320974]};

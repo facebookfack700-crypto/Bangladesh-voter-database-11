@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sig"]={"sigj":[1563093,873],"sigonojoy":[1607190]};

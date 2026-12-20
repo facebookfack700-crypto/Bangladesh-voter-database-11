@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tas"]={"tasu":[325924],"tasa":[334206],"tas":[594053,421612],"tasengsing":[700169,1022],"taser":[972501],"tasem":[1083853,30721],"tasin":[1135687],"tasen":[1453827],"tason":[1542286],"tasing":[1823001]};

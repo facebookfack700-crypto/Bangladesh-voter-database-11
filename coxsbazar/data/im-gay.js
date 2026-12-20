@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gay"]={"gayotri":[171667,967874,7749,3507,42193],"gayosbori":[741973,41],"gayetri":[1097120],"gayora":[1702991]};

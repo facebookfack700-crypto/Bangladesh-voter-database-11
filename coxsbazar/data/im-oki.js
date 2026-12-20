@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oki"]={"okil":[143570],"okirun":[1163156],"okimojan":[1169420],"okingpu":[1565088,94503,121],"okingla":[1822770,151,212]};

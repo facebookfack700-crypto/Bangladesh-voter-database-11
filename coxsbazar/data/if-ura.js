@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ura"]={"ura":[26415,552520,42566,837837,6,35,29958],"urasing":[1828458]};

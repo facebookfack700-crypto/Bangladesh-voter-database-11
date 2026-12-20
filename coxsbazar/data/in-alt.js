@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alt"]={"altaohid":[148152],"altoki":[718893],"altarek":[1801183]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yes"]={"yesamng":[914396],"yesen":[947701]};

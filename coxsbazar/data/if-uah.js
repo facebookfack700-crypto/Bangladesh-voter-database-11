@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uah"]={"uah":[107671],"uahomod":[1142774]};

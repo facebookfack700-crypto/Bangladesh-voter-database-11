@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kts"]={"ktsa":[1009375]};

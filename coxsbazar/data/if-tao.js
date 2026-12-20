@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tao"]={"taoyen":[914692],"taohidul":[1150128,33],"taong":[1828524]};

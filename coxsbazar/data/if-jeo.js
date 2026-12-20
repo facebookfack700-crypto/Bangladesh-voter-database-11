@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jeo"]={"jeor":[398831,106690,277498,194,147747],"jeoyor":[495003]};

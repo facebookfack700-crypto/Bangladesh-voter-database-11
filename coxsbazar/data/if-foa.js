@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:foa"]={"foa":[1139625]};

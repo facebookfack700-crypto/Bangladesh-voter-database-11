@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:imr"]={"imrasing":[913981,57],"imray":[1094120]};

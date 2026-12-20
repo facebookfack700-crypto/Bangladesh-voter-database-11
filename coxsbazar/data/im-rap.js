@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rap"]={"rapoti":[49054,982788],"rapi":[128779],"raposi":[570133,6878,100,14],"rapa":[617882],"rapiya":[717987,130263,30182],"rapoproti":[783295],"raponi":[1239387],"rapano":[1546650],"rapangsing":[1547578,545,108],"rapangsi":[1547776],"rap":[1808997],"rapanjo":[1828593],"rapanoniu":[1828734]};

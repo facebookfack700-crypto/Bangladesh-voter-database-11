@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ota"]={"otasing":[1541601,30],"otam":[1634977,361],"ota":[1660135],"otamng":[1660153],"otala":[1660219]};

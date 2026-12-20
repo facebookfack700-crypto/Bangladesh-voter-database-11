@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngs"]={"ngsa":[60213],"ngse":[1093841],"ngsu":[1529290]};

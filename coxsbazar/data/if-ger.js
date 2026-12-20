@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ger"]={"gerendr":[915036,708475],"gerang":[1202005]};

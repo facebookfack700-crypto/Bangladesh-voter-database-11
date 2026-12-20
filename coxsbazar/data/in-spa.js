@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:spa"]={"spa":[680617],"spana":[1815656]};

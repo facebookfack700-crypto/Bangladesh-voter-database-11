@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:suh"]={"suhab":[48795,89235],"suhendr":[159185],"suhrid":[172003,2,42,52],"suhel":[183296],"suhal":[276966],"suhor":[775597,139659],"suhas":[1317800],"suhorab":[1567795,468,107886,102324],"suhisaong":[1622493]};

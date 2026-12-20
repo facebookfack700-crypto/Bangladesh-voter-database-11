@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lng"]={"lngju":[703641],"lng":[1135962,1393,18596]};

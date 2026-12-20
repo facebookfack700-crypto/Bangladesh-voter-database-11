@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pas"]={"pasborti":[172045,27],"pason":[232076],"pasri":[562021],"pasoni":[575955],"pasa":[674870,28773,1070534,79],"pas":[816918,5954,374729],"pasoful":[1085987],"pasiron":[1089891],"pasada":[1150554],"pasanu":[1367548],"pasan":[1803382]};

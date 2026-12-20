@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iyu"]={"iyumasing":[890120],"iyu":[890128]};

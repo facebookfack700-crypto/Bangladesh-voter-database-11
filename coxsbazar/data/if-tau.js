@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tau"]={"tausing":[1545421,127,27,283419],"taukang":[1724438]};

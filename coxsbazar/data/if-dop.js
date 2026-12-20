@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dop"]={"dopal":[552392,4],"dopadar":[822228,27,1556,93740],"dopojar":[1513619],"dopesar":[1617709]};

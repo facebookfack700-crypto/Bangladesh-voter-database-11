@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ufo"]={"ufosa":[31576],"ufosing":[326224]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jie"]={"jiem":[86907,561870,206602,20390,59792,28,4902,27393,124260,244532,45745,5433],"jiemsahoriyar":[267610],"jiemfoyosol":[345421],"jiemsamosudin":[345534],"jiemirofan":[346137],"jiemuhiudin":[398302],"jie":[635844],"jiemorosedul":[940031],"jiemem":[978207],"jiemsorif":[1166365]};

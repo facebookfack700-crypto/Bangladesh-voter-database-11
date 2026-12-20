@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mui"]={"muiso":[158924],"muisu":[159039],"muibngpru":[700187,35],"mui":[837371,6593,22451,138,489996],"muina":[998856,270923],"muikan":[1356518],"muikanu":[1356521],"muingkjo":[1356755]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:raf"]={"rafikur":[60969],"rafu":[171045,2],"rafi":[380437,4149],"rafik":[453829,118349,206587,966659],"rafijur":[1466953]};

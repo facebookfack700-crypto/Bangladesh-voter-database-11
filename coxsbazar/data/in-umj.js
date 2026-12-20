@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:umj"]={"umjasing":[158776,366,943339,36712,405451],"umja":[159211,933452],"umjayi":[1098096,600176],"umjanu":[1101509],"umjasen":[1102463,35744],"umjayin":[1136242],"umjaying":[1138608],"umjau":[1544656],"umjano":[1563738],"umjayu":[1564035],"umjesa":[1815356]};

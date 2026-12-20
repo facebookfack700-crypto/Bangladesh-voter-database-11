@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ota"]={"otasing":[1540833],"otaong":[1542511],"otame":[1548381],"otanosing":[1548575],"otayangse":[1549721],"otala":[1658449],"ota":[1828390]};

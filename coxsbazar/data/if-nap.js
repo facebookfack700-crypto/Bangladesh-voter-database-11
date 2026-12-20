@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nap"]={"naping":[948128,344968,53],"napin":[1091747],"napu":[1563582,262815,2467]};

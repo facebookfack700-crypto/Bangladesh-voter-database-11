@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kro"]={"krono":[143968],"krosaong":[158800],"krola":[1293104]};

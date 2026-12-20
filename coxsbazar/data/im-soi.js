@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:soi"]={"soila":[246155,198177,8076,168098],"soi":[907558,503944],"soil":[921801],"soika":[1544659],"soisangpuri":[1828240],"soimala":[1828750]};

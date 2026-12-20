@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sye"]={"syeu":[1098845,1]};

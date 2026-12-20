@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uim"]={"uimala":[1828715,10,21]};

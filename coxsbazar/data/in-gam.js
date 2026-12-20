@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gam"]={"gamar":[115113],"gamun":[1102398],"gamesing":[1546816]};

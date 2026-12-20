@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sma"]={"smart":[1686821],"sma":[1770649],"smala":[1815194]};

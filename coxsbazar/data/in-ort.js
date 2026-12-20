@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ort"]={"orti":[171899,1092371],"orthika":[324841],"orthi":[340936,973488],"ortus":[1318448],"orthobi":[1607150]};

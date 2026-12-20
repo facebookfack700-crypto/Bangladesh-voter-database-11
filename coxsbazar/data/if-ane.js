@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ane"]={"anerayar":[1368],"aneyar":[177043,41840,473679,220179],"aneyarul":[1325551]};

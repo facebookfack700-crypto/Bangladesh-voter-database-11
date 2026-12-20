@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sei"]={"seir":[176855,25665,487847,1041453,82417],"seila":[529833,90637],"seida":[656856],"seinoja":[719622],"seimasing":[914180],"seidhuri":[974474],"seima":[1009115],"seindhobi":[1084634],"seinang":[1091775,76],"sei":[1091785,312576]};

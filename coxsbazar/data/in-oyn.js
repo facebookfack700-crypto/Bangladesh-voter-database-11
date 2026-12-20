@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oyn"]={"oyng":[1009388,668133]};

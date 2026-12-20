@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gam"]={"gamar":[115113],"gamun":[1102396,4,2,68],"gamong":[1137107]};

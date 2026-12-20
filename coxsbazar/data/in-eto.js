@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eto"]={"etoli":[1136823],"etominanul":[1297481,268422],"etoyan":[1828611]};

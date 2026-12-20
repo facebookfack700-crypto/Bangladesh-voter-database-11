@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:toa"]={"toahidul":[73800,363069],"toa":[231208,1602183]};
