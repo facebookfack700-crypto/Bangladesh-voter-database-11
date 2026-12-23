@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lar"]={"lari":[35189,161812,239349,12600],"lar":[86618],"laruriya":[262808]}

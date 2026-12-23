@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eko"]={"ekotannecha":[97840,312963],"ekotanesa":[97840,312963],"ekoramun":[127736],"ekotarun":[151286],"ekoti":[164386,345478],"ekotinonecha":[193674],"ekotinonesa":[193674],"ekoram":[226962],"ekolas":[282860],"ekodir":[301650],"ekotun":[340774],"ekolatun":[359290,1110],"ekodosi":[456123],"ekotin":[480729]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sey"]={"seyara":[4983,34646,1,145722,87518,31463,132621],"seyarun":[38833,125509,18930,186957,17378],"seyaru":[44826,319684],"seyar":[45557,397928,77888],"seyaron":[217038,150450],"seyatunnecha":[244301],"seyatunesa":[244301],"seyali":[313932],"seyomona":[344415],"seyal":[488277,6945],"seyamoti":[511615],"seyatun":[515860]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aid"]={"aidur":[100891],"aidor":[285297],"aid":[313293],"aidulla":[363744],"aidol":[439387],"aidali":[470986]}

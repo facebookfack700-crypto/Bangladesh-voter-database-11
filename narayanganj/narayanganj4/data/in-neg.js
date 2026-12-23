@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:neg"]={"negaban":[127376,811]}

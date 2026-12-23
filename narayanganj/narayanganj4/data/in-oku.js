@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oku"]={"okul":[102448,43057,258372]}

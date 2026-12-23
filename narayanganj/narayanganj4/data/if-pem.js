@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pem"]={"pemanond":[334779,53254,3000,109048]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fur"]={"furokan":[26128,56775,30747,78858,81894,960,66532,73587],"furokat":[92329],"furokhan":[275362],"furon":[421849]}

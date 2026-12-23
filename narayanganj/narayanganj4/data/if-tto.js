@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tto"]={"ttosoman":[28132,109894,356584],"ttoyaji":[101009],"ttoyaj":[120746],"ttohar":[138138],"ttoyadud":[141382,382156],"ttoyajed":[160253],"ttomor":[299256,165610,50430],"ttohab":[410421,12390,64609],"ttohed":[422442],"ttobayodul":[464698],"ttoyahed":[534479]}

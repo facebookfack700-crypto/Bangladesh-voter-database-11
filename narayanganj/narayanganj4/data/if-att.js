@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:att"]={"attab":[37409,21110,107411,131784],"attop":[57383],"atton":[166595],"attorongg":[234182],"attap":[329100,184004],"attaf":[334718],"attoyal":[413373],"attabuddin":[531868]}

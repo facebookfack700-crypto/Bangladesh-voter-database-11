@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pir"]={"pironi":[4058],"piruja":[44497,306274],"pirojatun":[55379],"pira":[85793],"piribhanu":[87818],"piribanu":[87818],"piru":[87834],"piron":[116898],"pir":[154562],"pirimon":[227275],"pirobanu":[255754],"piroja":[373509,5488,152743],"pirina":[477097]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:laj"]={"lajudin":[164094,1,11914],"laju":[327792,132789,78799],"lajim":[509330]}

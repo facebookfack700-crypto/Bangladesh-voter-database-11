@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ist"]={"istiyaj":[18732],"istifan":[53654],"istiyak":[55867,84387,23188,140624,1190,109609,31099,90915],"isteba":[190353],"ista":[231493],"istefa":[261764],"istak":[285482],"istiya":[301220],"isti":[301472,3784],"ist":[316833],"isteda":[424918],"istiak":[431407],"istayin":[434491],"istehar":[480620]}

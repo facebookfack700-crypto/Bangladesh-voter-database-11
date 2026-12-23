@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poc"]={"pochiron":[35308,360889],"pochi":[49280,70520,59730,109373,42392,88953],"pochoni":[127460],"pochibibi":[140478],"pochoban":[323883],"pochu":[415007],"pochiya":[535044]}

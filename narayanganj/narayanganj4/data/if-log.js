@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:log"]={"logiyot":[168317],"logitulja":[177601],"logindr":[258420],"loghunath":[525524],"logunath":[525524]}

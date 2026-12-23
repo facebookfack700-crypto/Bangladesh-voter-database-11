@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ent"]={"enteyaj":[20318],"entejar":[52610],"entajul":[243632,70300,202886],"entoni":[456587]}

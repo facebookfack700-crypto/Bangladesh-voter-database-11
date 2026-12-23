@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pud"]={"puddar":[4197,4022,3043],"pudar":[4197,4022,3043]}

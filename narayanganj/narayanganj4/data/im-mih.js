@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mih"]={"mihinur":[21022,435329],"mihara":[303480],"mihiron":[316273,152416],"mihin":[324116],"mihar":[383680,21343,95221]}

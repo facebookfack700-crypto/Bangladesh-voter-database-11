@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ind"]={"indrojid":[75518],"indrojit":[79546,132194,15069,39661,11171,114,76,5,114034,68179,44711],"indris":[148416],"indika":[189744],"indobala":[217235],"indromoti":[257420,500],"indr":[313752,39741,44929],"indrojib":[505431]}

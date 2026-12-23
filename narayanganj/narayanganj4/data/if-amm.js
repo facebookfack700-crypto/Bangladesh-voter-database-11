@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:amm"]={"ammod":[21510,146815,173369,1024],"ammed":[183146],"ammar":[456104]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apt"]={"aptarun":[50886,169099],"aptena":[233412]}

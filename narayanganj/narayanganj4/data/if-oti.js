@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oti"]={"otiyar":[85554,401524],"otindr":[267368,10102,12956,176211]}

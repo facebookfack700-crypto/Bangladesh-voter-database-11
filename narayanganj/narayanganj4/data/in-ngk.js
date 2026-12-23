@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngk"]={"ngkng":[19355,35587],"ngkohammod":[174341],"ngkohamod":[174341]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:net"]={"netu":[9485],"nettoyaj":[194726],"netoyaj":[194726]}

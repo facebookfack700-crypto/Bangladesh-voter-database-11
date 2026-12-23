@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bou"]={"bouddh":[74772,203136,40392,18244,5814,31665,114569],"bouddha":[209336],"bouchan":[278238],"bouddhonath":[288789],"bouddonath":[465316],"boudh":[499315]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uno"]={"unojila":[2946,10,63282],"unoti":[11720,487936,2358],"unonecha":[418463,97055],"unonesa":[418463,97055]}

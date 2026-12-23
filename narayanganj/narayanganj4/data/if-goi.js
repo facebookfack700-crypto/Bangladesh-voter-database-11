@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:goi"]={"goijoddi":[53144],"goijoddin":[69267,12655,23405,180821],"goijuddin":[102953,165402],"goiij":[169370,36174],"goij":[169370,36174],"goiyar":[180198],"goiijuddin":[220450],"goijudin":[220450],"goiijoddin":[304327],"goijodin":[304327]}

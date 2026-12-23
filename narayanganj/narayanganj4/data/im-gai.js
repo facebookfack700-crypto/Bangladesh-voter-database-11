@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gai"]={"gain":[15366,2932,96392,251878,105004]}

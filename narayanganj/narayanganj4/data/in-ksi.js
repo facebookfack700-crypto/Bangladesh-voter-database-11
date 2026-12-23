@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ksi"]={"ksitis":[17159,1139,342,173338,24271,103727,78389],"ksirodha":[257232],"ksiresbor":[259200],"ksir":[375868]}

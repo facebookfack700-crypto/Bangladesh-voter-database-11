@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bai"]={"baijul":[99361,6725],"baitul":[99409,41,170423,3059],"bain":[127429,225722,420,10,64,96],"bair":[230005,34508],"baitullah":[354593],"baidul":[423246],"baiya":[453940]}

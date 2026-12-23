@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:koi"]={"koilos":[80284],"koipod":[133846],"koibort":[194426],"koilash":[197644,59588,181776],"koilas":[257766,212031],"koisor":[346833],"koijudin":[354813],"koilach":[480006],"koila":[507493]}

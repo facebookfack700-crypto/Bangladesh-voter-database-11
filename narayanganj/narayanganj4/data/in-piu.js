@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:piu"]={"piusi":[131542],"piu":[258114,193],"piuli":[262913,20423],"piurifikeshon":[520160,1783,1938,3341,2],"piurifikeson":[520160,1783,1938,3341,2]}

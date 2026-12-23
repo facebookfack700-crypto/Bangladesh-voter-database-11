@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alk"]={"alkachir":[105930],"alkasir":[105930],"alkaosar":[435948]}

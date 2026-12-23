@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tto"]={"ttoyahid":[122579],"ttomor":[122871,371759],"ttoyaj":[367471],"ttoyadud":[422864],"ttoyahidujjaman":[422875]}

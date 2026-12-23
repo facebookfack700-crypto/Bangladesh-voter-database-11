@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:not"]={"noton":[35315],"nottofel":[173425],"notofel":[173425],"notik":[176796],"notija":[185523],"notiya":[239161],"nottoyab":[536791],"notoyab":[536791],"nottoshadujjaman":[538733],"notosadujaman":[538733]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dat"]={"datt":[113639],"dat":[113639],"databbor":[163522,8,7608],"databor":[163522,8,7608],"dattoladar":[506068],"datoladar":[506068]}

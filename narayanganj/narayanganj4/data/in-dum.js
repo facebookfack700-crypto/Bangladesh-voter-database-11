@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dum"]={"dumori":[326947],"dum":[523978,1,519,864,719,21]}

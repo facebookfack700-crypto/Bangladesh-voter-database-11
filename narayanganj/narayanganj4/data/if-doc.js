@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doc"]={"dochir":[3006,426536,48734,14038],"dochim":[4601,476706],"dochijol":[8566,887,106061,66339,285029,9887,6],"dochomot":[315638],"doch":[383123],"dochomamud":[383125],"dochimoddin":[476681],"dochi":[476694],"dochijul":[498542,1]}

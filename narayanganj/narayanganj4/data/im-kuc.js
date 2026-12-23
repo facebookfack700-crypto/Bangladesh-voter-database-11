@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kuc"]={"kuchchum":[3278],"kuchorun":[18824],"kuchurun":[19187,345445,11419],"kuchiya":[39912,168437,4419,75821],"kuchi":[40320],"kuchonahar":[80829],"kuchum":[329816,126895],"kuchirun":[504307]}

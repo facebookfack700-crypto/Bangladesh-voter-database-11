@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:juh"]={"juhura":[60175,121334,5553,237212,46008],"juhuda":[94487],"juhana":[100653],"juhan":[131203],"juhayer":[215345,120694],"juhurul":[293836,83927],"juhair":[306116],"juhar":[306116],"juheb":[308505],"juhera":[327344,242],"juhairiya":[397689],"juhariya":[397689],"juhururol":[455783],"juhora":[473256]}

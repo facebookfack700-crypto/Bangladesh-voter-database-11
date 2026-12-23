@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rog"]={"roghunath":[191450],"rogunath":[191450,269998],"roghu":[375475],"rogu":[375475],"roghunondon":[461657],"rogunondon":[461657],"roghuronjon":[463076],"roguronjon":[463076],"roghunarth":[495058],"rogunarth":[495058]}

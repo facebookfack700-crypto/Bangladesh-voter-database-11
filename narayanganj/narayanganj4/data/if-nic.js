@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nic"]={"nichar":[46760,157968,66745,526],"nichab":[139192],"nichir":[419336]}

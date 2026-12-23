@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aif"]={"aiful":[131355,179145],"aifol":[395792]}

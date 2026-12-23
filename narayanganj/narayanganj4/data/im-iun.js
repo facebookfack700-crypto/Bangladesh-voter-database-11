@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iun"]={"iunusa":[128200,204124],"iunuch":[149442],"iunus":[149442],"iunucha":[332324]}

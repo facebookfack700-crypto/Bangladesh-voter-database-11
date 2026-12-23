@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ruj"]={"rujobhan":[14410],"rujoban":[14410],"ruj":[249714],"rujob":[289763],"rujuni":[349473],"rujaf":[376776],"rujomot":[377437],"rujjuk":[402093],"rujuk":[402093],"rujel":[450798],"ruji":[510932],"rujotum":[511160]}

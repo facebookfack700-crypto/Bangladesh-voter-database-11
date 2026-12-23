@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ddo"]={"ddoula":[74000],"ddoha":[334988,1]}

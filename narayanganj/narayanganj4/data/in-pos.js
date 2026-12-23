@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pos"]={"poshora":[72380],"posora":[72380],"posi":[121032,197910],"poshal":[129629],"posal":[129629],"poshuram":[199474,58992],"posuram":[199474,58992],"poshagi":[317667,170135],"posagi":[317667,170135],"posomita":[477602],"posik":[482148],"poshakhi":[488180],"posaki":[488180],"poshidul":[516673],"posidul":[516673]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:shn"]={"shngkori":[214864,1024,26110,284579]}

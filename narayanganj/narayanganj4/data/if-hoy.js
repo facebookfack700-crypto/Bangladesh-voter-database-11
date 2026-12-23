@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hoy"]={"hoyorot":[13997,32305,29093,5119,77906,23222,26324,27584,67881,161930],"hoyojon":[72875,2032,58038],"hoyobor":[116475],"hoyodar":[266163],"hoyobar":[358021],"hoyojommod":[374354],"hoyojomod":[374354],"hoyajuddin":[412671],"hoyajudin":[412671],"hoyojun":[430850,189,18],"hoy":[437779],"hoyojol":[438001]}

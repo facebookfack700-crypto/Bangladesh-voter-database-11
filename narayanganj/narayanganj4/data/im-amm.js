@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:amm"]={"ammater":[33291],"ammotun":[59811],"ammiya":[124498,36824,1,42925,9141,324831],"ammaten":[128311],"ammatun":[178317],"ammajan":[213145,114153,19810,15431],"ammurun":[235822],"amm":[264976],"amma":[265939,68500],"ammatinnecha":[266402],"ammi":[322303],"ammun":[337381],"ammajon":[368229],"ammaton":[498464],"ammir":[533794]}

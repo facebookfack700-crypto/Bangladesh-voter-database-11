@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dng"]={"dngser":[492497],"dngshekh":[498700],"dngsek":[498700]}

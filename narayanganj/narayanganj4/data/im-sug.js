@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sug"]={"sugondha":[3479],"sugera":[42213,2,207875,136818],"sugol":[276855],"sugur":[356922],"sugiya":[471076]}

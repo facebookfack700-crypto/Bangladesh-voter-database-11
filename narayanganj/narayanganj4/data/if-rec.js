@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rec"]={"rechal":[48528],"rechot":[194870,107715],"rechod":[240367,247706]}

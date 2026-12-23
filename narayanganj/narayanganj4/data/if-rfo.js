@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rfo"]={"rfokir":[2039,80600]}

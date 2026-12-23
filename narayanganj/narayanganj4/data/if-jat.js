@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jat"]={"jatiy":[79288],"jatr":[80355],"jator":[114147],"jatrai":[164685],"jatra":[164685,144548,155376],"jatir":[292922]}

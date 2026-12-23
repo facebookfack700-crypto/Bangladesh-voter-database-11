@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ing"]={"inggoloddin":[15406],"ingolodin":[15406],"inggul":[52032,198518,127132,127565],"ingul":[52032,198518,127132,127565],"ingrej":[58926],"inggur":[69864],"ingur":[69864],"inggol":[155150,95402],"ingol":[155150,95402],"ingraj":[257399,230246],"inggon":[468592],"ingon":[468592]}

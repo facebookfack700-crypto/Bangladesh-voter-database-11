@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pok"]={"pokon":[85711],"pokhirul":[331183],"pokirul":[331183],"poka":[537893]}

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mek"]={"mekolina":[1080],"mekh":[40880,468632],"mek":[40880,468632],"mekail":[157791],"mekal":[157791],"mekar":[372043]}

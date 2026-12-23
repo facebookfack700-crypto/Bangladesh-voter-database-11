@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:auy"]={"auyal":[1716,78,25471,5059,22198,3735,1,19445,63836,7294,150027,1354,68247,4,1490,25049,25837,44136,69226],"auyalen":[19214,447917],"auyalonunecha":[73857],"auyalonunesa":[73857],"auyalur":[75591],"auyalobi":[92980,75802],"auyalennecha":[200234],"auyalenesa":[200234],"auyali":[367975,166811],"auyubun":[525570]}

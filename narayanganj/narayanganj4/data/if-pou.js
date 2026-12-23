@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pou"]={"poul":[1573,346522],"poukka":[85419],"poulon":[341444],"pouramanik":[396613],"pouromanik":[399006,101481,5160],"pousha":[464207]}

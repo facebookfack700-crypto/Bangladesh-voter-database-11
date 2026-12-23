@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nin"]={"nin":[19242,91312,233715],"ninomaj":[158726]}
